@@ -134,6 +134,14 @@ roles:
         affiliation: RWTH Aachen University
         photo: /assets/img/organizers/philipp-schroer.jpg
         photo_source: https://pschroer.de/generated-images/profile-picture.webp
+  - title: HotCRP Chair
+    people:
+      - name: Jan-Gustav Michnia
+        url: https://moves.rwth-aachen.de/people/jan-michnia/
+        affiliation: RWTH Aachen University
+        email: michnia@cs.rwth-aachen.de
+        photo: /assets/img/organizers/jan-gustav-michnia.jpg
+        photo_source: https://moves.rwth-aachen.de/_astro/jan-michnia.BejmGpw2_Z1KjQhR.jpg
   - title: Mentoring Workshop Chairs
     people:
       - name: Ravi Mangal

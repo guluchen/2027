@@ -66,22 +66,10 @@ $compact-logo-gap: 1rem;
 $compact-row-width: 5 * $compact-logo-width + 4 * $compact-logo-gap;
 
 .home-supporters {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-7) var(--space-4);
+  container-type: inline-size;
   margin-top: var(--space-9);
   padding: var(--space-6) 0;
   border-top: var(--border-strong);
-}
-
-.home-supporters > section {
-  container-type: inline-size;
-  flex: 0 1 13rem;
-  min-width: 0;
-}
-
-.home-supporters > section:first-child {
-  flex: 1 1 $compact-row-width;
 }
 
 .home-supporters h2 {
@@ -100,10 +88,6 @@ $compact-row-width: 5 * $compact-logo-width + 4 * $compact-logo-gap;
 
 .supporter-grid--compact .supporter-grid__item {
   flex: 0 1 min(#{$compact-logo-width}, calc((100% - #{2 * $compact-logo-gap}) / 3));
-}
-
-.supporter-grid--compact .supporter-grid__item:only-child {
-  flex-basis: 9.5rem;
 }
 
 .supporter-grid--compact .supporter-link__logo {

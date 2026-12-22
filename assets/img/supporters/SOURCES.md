@@ -8,4 +8,3 @@ The layouts give the logos a common maximum height and let them scale to the ava
 - The stacked, two-color NVIDIA logo comes from the official SVG, with the canvas trimmed and clear space provided by the layout. [NVIDIA brand guidelines](https://www.nvidia.com/en-us/about-nvidia/legal-info/logo-brand-usage/)
 - The TNO-ESI header logo comes from the official [TNO-ESI website](https://esi.tno.nl/publish/pages/7341/tno-esi-logo.svg).
 - VERSEN: <https://www.versen.nl/assets/img/logos/VERSEN-logo.svg>, offered on <https://www.versen.nl/contents/about/logos>.
-- CPEC: <https://www.perspicuous-computing.science/wp-content/uploads/2019/11/Logo_CPEC_final_RGB.png>, from <https://www.perspicuous-computing.science/>.
